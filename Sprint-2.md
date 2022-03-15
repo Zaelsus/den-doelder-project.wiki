@@ -1,6 +1,5 @@
 # **14/3/22 - Monday:**
-
-The team started working on the requirements report:
+## The team started working on the requirements report:
 Started coming up with ideas for our elicitation plan and write it down, planned a tour in the factory and a presentation (interview) with the client next week. 
 
 # **15/3/22 - Tuesday:**
