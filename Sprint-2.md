@@ -15,5 +15,12 @@ we also updated out attendance sheet documentation to keep track of who particip
 # Monday - Site visit, Elicitation Plan Start, System Context Plan start
 # Tuesday - System Context Finish, Elicitation Plan Continuation, Prototype Start
 # Wednesday - Elicitation Plan Finish, Prototype Finish
+Everyone worked on finishing the elicitation plan, during the lecture Valentijn presented it to Frans and the rest of the group. The received feedback was implemented in the plan.
+
 # Thursday - Team Meeting, Client Meetings, Retrospective
+the client came to the school for a demo, we showed them multiple items:
+* our prototype
+* multiple files to make sure that the information we put in them was correct
+We did not get alot of feedback here, almost everything was good. The big change was that soon there will be a function dissapearing because it will be done by someone else.
 # Friday - PPD Sprint Planning Session
+The present member started creating a sprint planning for the next sprint. This is not finished yet but will be done on monday
