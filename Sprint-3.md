@@ -1,32 +1,35 @@
-## monday 28/3
-Everyone - making the sprint planning and filling all the necessary information in the planning itself, at first alot of "panick" becuase now 2 of our group members quit. Kevin and Borna quit.
+## Monday 28/3
+Everyone -  We had lecture in the morning and after that we proceeded to create the sprint planning for this sprint.
+Two group members exited the group - Kevin and Borna.
+Deji and Nick worked on the feedback for the Environment Assessment of Deji.
+Valentijn - client contact and adding labels to all the github issues.
+During the day we also had a conversation with Loek about what may be the impact of another group member leaving.
 
-* Shirel - lecture, environment check with noah, conversation with Loek on what to do and to see if Noah could join our group 
-* Deji - environment with Nick
-* Nick - environment with Deji
-* Valentijn - client contact and adding labels to all the github issues.
+## Tuesday 29/3
+The team had a conversation with a lecturer about the situation of the team and what further actions may be possible like a division of the team members among other groups
+As a group we sat together and prepared for the environment assessment, shared information and features
+As well we had a lecture about business processes 
+* Shirel - working on ppd-e with Manon (different group),environment check with Noah, worked on the recordings from the tour (documenting the elicitation technique)
+* Deji - ppd-e, making the questionnaire
+* Nick - working on ppd-e, meeting for the environment with Jonah 
+* Valentijn - Contact with other group, documenting client visit, documenting feedback from presentation, feedback on questionnaire
 
-## tuesday 29/3
-* Shirel - working on ppd-e with Manon (different group)
-* Deji - ppd-e, making the questionaire
-* Nick - working on ppd, meeting for the environment with Jonah 
-* Valentijn - Contact with other group, documenting client visit, documenting feedback from presentation, feedback on questionaire
-## wednesday 30/3
+## Wednesday 30/3
+Nick and Shirel attended the lecture in the morning, afterwards sat together with Deji to give feedback and edit the questionnaire. 
+Nick and Deji left to go to a visit at Den-Doelder to execute their elicitation techniques. Shirel and Valentijn worked on the requirements section
+and updated the wiki page.
+Shirel continued working on the recordings from the tour to write her part in the elicitation results section as well had her Environment Assessment. 
 
-## thursday 31/3
-* Shirel - documenting the recordings from the factory visit
-* Deji - tour at den doelder
-* Nick - tour at den doelder
-* Valentijn - finishing wiki page updates
+## Thursday 31/3
 
-## friday 1/4
+## Friday 1/4
 
-## monday 4/4
+## Monday 4/4
 
-## tuesday 5/4
+## Tuesday 5/4
 
-## wednesday 6/4
+## Wednesday 6/4
 
-## thursday 7/4
+## Thursday 7/4
 
-## friday 8/4
+## Friday 8/4
