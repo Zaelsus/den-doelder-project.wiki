@@ -14,6 +14,7 @@ we also updated out attendance sheet documentation to keep track of who particip
 
 # Monday - Site visit, Elicitation Plan Start, System Context Plan start
 # Tuesday - System Context Finish, Elicitation Plan Continuation, Prototype Start
+deji started working on the prototype to show to the client during the demo
 # Wednesday - Elicitation Plan Finish, Prototype Finish
 Everyone worked on finishing the elicitation plan, during the lecture Valentijn presented it to Frans and the rest of the group. The received feedback was implemented in the plan.
 
