@@ -9,12 +9,19 @@ as well as updated the git hub so the environment is ready to use, including spr
 we also updated out attendance sheet documentation to keep track of who participated when and if not why.
 
 # Wednesday - Team Planning Meeting, Exam Prep
+everyone worked on getting a good planning together, we also decided not to do any other group work to make time to prepare for the exam
 # Thursday - FDE Exam, System Context Mock-up 
+exam, after this everyone worked on the system context mock-up
+
 # Friday - PPD Retrospective Session
+we had the lecture which was about feedback, we immediately did it with the member who were at school
 
 # Monday - Site visit, Elicitation Plan Start, System Context Plan start
+shirel and valentijn had a factory visit at den doelder, the rest started on the elicitation plan
+
 # Tuesday - System Context Finish, Elicitation Plan Continuation, Prototype Start
-deji started working on the prototype to show to the client during the demo
+deji started working on the prototype to show to the client during the demo. the rest worked on the elicitation plan
+
 # Wednesday - Elicitation Plan Finish, Prototype Finish
 Everyone worked on finishing the elicitation plan, during the lecture Valentijn presented it to Frans and the rest of the group. The received feedback was implemented in the plan.
 
