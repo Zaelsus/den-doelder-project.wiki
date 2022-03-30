@@ -14,10 +14,10 @@ Everyone - making the sprint planning and filling all the necessary information 
 ## wednesday 30/3
 
 ## thursday 31/3
-Shirel - 
-Deji - tour at den doelder
-Nick - tour at den doelder
-Valentijn - finishing wiki page updates
+* Shirel - 
+* Deji - tour at den doelder
+* Nick - tour at den doelder
+* Valentijn - finishing wiki page updates
 
 ## friday 1/4
 
