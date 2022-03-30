@@ -10,10 +10,14 @@ Everyone - making the sprint planning and filling all the necessary information 
 * Shirel - working on ppd-e with Manon (different group)
 * Deji - ppd-e, making the questionaire
 * Nick - working on ppd, meeting for the environment with Jonah 
-* Valentijn - Contact with other group, documenting client visit, documenting feedback from presentation
+* Valentijn - Contact with other group, documenting client visit, documenting feedback from presentation, feedback on questionaire
 ## wednesday 30/3
 
 ## thursday 31/3
+Shirel - 
+Deji - tour at den doelder
+Nick - tour at den doelder
+Valentijn - finishing wiki page updates
 
 ## friday 1/4
 
