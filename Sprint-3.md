@@ -26,6 +26,7 @@ and updated the wiki page.
 * nick - ppd
 * deji - ppd
 * valentijn - introduction to the requirements report
+later on in the day everyone worked on the overview of system pages.
 
 ## Friday 1/4
 
