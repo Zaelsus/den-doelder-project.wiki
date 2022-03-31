@@ -15,12 +15,17 @@ As well we had a lecture about business processes
 * Valentijn - Contact with other group, documenting client visit, documenting feedback from presentation, feedback on questionnaire
 
 ## Wednesday 30/3
-Nick and Shirel attended the lecture in the morning, afterwards sat together with Deji to give feedback and edit the questionnaire. 
-Nick and Deji left to go to a visit at Den-Doelder to execute their elicitation techniques. Shirel and Valentijn worked on the requirements section
+* Nick and Shirel attended the lecture in the morning, afterwards sat together with Deji to give feedback and edit the questionnaire. 
+* Nick and Deji left to go to a visit at Den-Doelder to execute their elicitation techniques. Shirel and Valentijn worked on the requirements section
 and updated the wiki page.
-Shirel continued working on the recordings from the tour to write her part in the elicitation results section as well had her Environment Assessment. 
+* Shirel continued working on the recordings from the tour to write her part in the elicitation results section as well had her Environment Assessment. 
+* Valentijn wrote three requirements
 
 ## Thursday 31/3
+* shirel - ppd
+* nick - ppd
+* deji - ppd
+* valentijn - introduction to the requirements report
 
 ## Friday 1/4
 
