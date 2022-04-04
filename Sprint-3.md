@@ -28,8 +28,28 @@ and updated the wiki page.
 later on in the day everyone worked on the overview of system pages.
 
 ## Friday 1/4
+PPD Workshop
+Presentation/Demo Workshop
 
 ## Monday 4/4
+Sprint Meeting
+Task Division
+Rough mock up of website design
+Dataflow Update
+Meeting with Daan
+Risk Documentation
+
+User Stories - Shirel
+Exam Review - All
+Business Process
+	Administration - Shirel
+	Truck Driver - Deji
+	Production - Nick
+Elicitation Paragraph - Deji
+
+Documentation Update - Shirel
+Extra requirements - Shirel
+Over weekend, completed elicitation paragraph - Shirel
 
 ## Tuesday 5/4
 
