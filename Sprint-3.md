@@ -19,7 +19,6 @@ As well we had a lecture about business processes
 * Nick and Deji left to go to a visit at Den-Doelder to execute their elicitation techniques. Shirel and Valentijn worked on the requirements section
 and updated the wiki page.
 * Shirel continued working on the recordings from the tour to write her part in the elicitation results section as well had her Environment Assessment. 
-* Valentijn wrote three requirements
 
 ## Thursday 31/3
 * shirel - ppd
