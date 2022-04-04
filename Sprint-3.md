@@ -40,12 +40,8 @@ Presentation/Demo Workshop
 * Risk Documentation
 * User Stories - Shirel
 * Exam Review - All
-* Business Process
-* * 	Administration - Shirel
-* * 	Truck Driver - Deji
-* * 	Production - Nick
+* Business Process (Administration - Shirel, Truck Driver - Deji, Production - Nick)
 * Elicitation Paragraph - Deji
-
 * Documentation Update - Shirel
 * Extra requirements - Shirel
 * Over weekend, completed elicitation paragraph - Shirel
