@@ -28,8 +28,8 @@ and updated the wiki page.
 later on in the day everyone worked on the overview of system pages.
 
 ## Friday 1/4
-PPD Workshop
-Presentation/Demo Workshop
+* PPD Workshop
+* Presentation/Demo Workshop
 
 ## Monday 4/4
 * Sprint Meeting
