@@ -47,6 +47,12 @@ later on in the day everyone worked on the overview of system pages.
 * Over weekend, completed elicitation paragraph - Shirel
 
 ## Tuesday 5/4
+* Update truck driver prototyle - Deji
+* Requirements - Shirel
+* Update overall prototype - Shirel
+* Review the introduction - Nick & Shirel
+* Prepare HTML environment - Nick
+* Elicitation Paragraph - Nick
 
 ## Wednesday 6/4
 
