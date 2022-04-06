@@ -55,10 +55,10 @@ later on in the day everyone worked on the overview of system pages.
 * Elicitation Paragraph - Nick
 
 ## Wednesday 6/4
-Shirel -  updated user stories, finished requirements, changes to prototype, CRUD
-Nick - requirements and CRUD work, add a paragraph to business process
-Deji - Requirements
-Valentijn - Introduction update according to feedback, sent questions to Robert (client)
+* Shirel -  updated user stories, finished requirements, changes to prototype, CRUD
+* Nick - requirements and CRUD work, add a paragraph to business process
+* Deji - Requirements
+* Valentijn - Introduction update according to feedback, sent questions to Robert (client)
 ## Thursday 7/4
 
 ## Friday 8/4
