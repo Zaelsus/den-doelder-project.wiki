@@ -61,7 +61,7 @@ later on in the day everyone worked on the overview of system pages.
 * Valentijn - Introduction update according to feedback, sent questions to Robert (client)
 ## Thursday 7/4
 in the afternoon:
-*everyone - demo with the client, robert came to school. 
+*everyone - demo with the client, robert came to school. evening we had a retrospective
 * nick and deji - crud view
 * shirel - 
 * valentijn - updating wiki
