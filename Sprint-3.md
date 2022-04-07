@@ -65,7 +65,7 @@ in the afternoon:
 *everyone - demo with the client, robert came to school. evening we had a retrospective, validation
 * nick - crud, tips and trick to others
 * deji - crud
-* shirel - crud, appendixes
+* shirel - crud, appendixes, updated elicitation results for document analysis, and her paragraph for interviews and observations, added to documentation folder the needed evidence 
 * valentijn - updating wiki, documenting the demo to save later, appendixes
 
 ## Friday 8/4
