@@ -62,7 +62,7 @@ later on in the day everyone worked on the overview of system pages.
 
 ## Thursday 7/4
 in the afternoon:
-*everyone - demo with the client, robert came to school. evening we had a retrospective
+*everyone - demo with the client, robert came to school. evening we had a retrospective, validation
 * nick - crud, tips and trick to others
 * deji - crud
 * shirel - crud
