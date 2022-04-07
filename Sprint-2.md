@@ -23,7 +23,7 @@ shirel and valentijn had a factory visit at den doelder, the rest started on the
 deji started working on the prototype to show to the client during the demo. the rest worked on the elicitation plan
 
 # Wednesday - Elicitation Plan Finish, Prototype Finish
-Everyone worked on finishing the elicitation plan, during the lecture Valentijn presented it to Frans and the rest of the group. The received feedback was implemented in the plan.
+Everyone worked on finishing the elicitation plan, during the lecture this was presented to Frans and the rest of the group. The received feedback was implemented in the plan.
 
 # Thursday - Team Meeting, Client Meetings, Retrospective
 the client came to the school for a demo, we showed them multiple items:
@@ -31,4 +31,4 @@ the client came to the school for a demo, we showed them multiple items:
 * multiple files to make sure that the information we put in them was correct
 We did not get alot of feedback here, almost everything was good. The big change was that soon there will be a function dissapearing because it will be done by someone else.
 # Friday - PPD Sprint Planning Session
-The present member started creating a sprint planning for the next sprint. This is not finished yet but will be done on monday
+The present members started creating a sprint planning for the next sprint. This is not finished yet but will be done on monday
