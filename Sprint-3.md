@@ -65,7 +65,7 @@ in the afternoon:
 *everyone - demo with the client, robert came to school. evening we had a retrospective, validation
 * nick - crud, tips and trick to others
 * deji - crud
-* shirel - crud
-* valentijn - updating wiki, documenting the demo to save later
+* shirel - crud, appendixes
+* valentijn - updating wiki, documenting the demo to save later, appendixes
 
 ## Friday 8/4
