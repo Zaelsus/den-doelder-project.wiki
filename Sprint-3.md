@@ -59,10 +59,13 @@ later on in the day everyone worked on the overview of system pages.
 * Nick - requirements and CRUD work, add a paragraph to business process
 * Deji - Requirements
 * Valentijn - Introduction update according to feedback, sent questions to Robert (client)
+
 ## Thursday 7/4
 in the afternoon:
 *everyone - demo with the client, robert came to school. evening we had a retrospective
-* nick and deji - crud view
-* shirel - 
-* valentijn - updating wiki
+* nick - crud, tips and trick to others
+* deji - crud
+* shirel - crud
+* valentijn - updating wiki, documenting the demo to save later
+
 ## Friday 8/4
