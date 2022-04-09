@@ -73,4 +73,5 @@ in the afternoon:
 * Nick finished his CRUD of hourly reports, updated appendixes
 * Shirel, Deji and Nick worked on the validation chapter
 * Valetijn and Shirel updated the introduction 
+
 The group made sure all the evidence is gathered, checked all the files and submitted both the requirements report and the project result 
