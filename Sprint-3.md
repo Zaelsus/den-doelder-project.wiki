@@ -68,4 +68,9 @@ in the afternoon:
 * shirel - crud, appendixes, updated elicitation results for document analysis, and her paragraph for interviews and observations, added to documentation folder the needed evidence 
 * valentijn - updating wiki, documenting the demo to save later, appendixes
 
-## Friday 8/4
+## Friday 8/4 and Saturday 9/4
+* Deji finished his CRUD of truck driver, and worked on the business car diagram together with Nick
+* Nick finished his CRUD of hourly reports, updated appendixes
+* Shirel, Deji and Nick worked on the validation chapter
+* Valetijn and Shirel updated the introduction 
+The group made sure all the evidence is gathered, checked all the files and submitted both the requirements report and the project result 
