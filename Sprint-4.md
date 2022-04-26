@@ -7,3 +7,5 @@ New members to team 6! Manon and Noah :)
 Sprint planning, updated the GitHub projects and issues and assigned them to group members, updated wiki page, finished the kick off files and uploaded them. 
 
 We also had a meeting with our project lecturer to get a better guidance on the planning of this sprint and the update of our files. 
+
+Manon and Shirel started working on the ERD for the ERP databases
