@@ -1,6 +1,8 @@
 ## Monday - 25/4/22:
 Kick off lecture for the new quartile, starting with updating of the kick off files.
 
+New members to team 6! Manon and Noah :)
+
 ## Tuesday - 26/4/22:
 Sprint planning, updated the GitHub projects and issues and assigned them to group members, updated wiki page, finished the kick off files and uploaded them. 
 
