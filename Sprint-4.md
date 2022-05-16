@@ -44,6 +44,15 @@ The group discussed the replacement of the tracker since Valentijn is on persona
 - Nick and Noah added existing code from previous quartile to the new layout (Bulma needs to be fixed later), finished implementing the layout according to the group`s design.
 - Deji continued working on the first batch check
 
+## Thursday - 12/5/22:
+- Manon and shirel worked on fixing the view pages of orders and hourly check up to work with the ERP.
+- Nick and Noah updated the inactive navigation links and styling, then helped Deji with code issues
+- After the break everyone worked on merging and getting everything to work on the main branch as preparation for the Demo.
+
+## Friday - 13/5/22:
+- Workshop about team phases 
+- Demo with the project lecturer + feedback and help with issues
+- Retrospective ritual 
 
 
 
