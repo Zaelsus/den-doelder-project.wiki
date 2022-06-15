@@ -124,7 +124,7 @@ AOB:
 * Look at changing the sidebar and menu items to a Laravel Component, using “sections” 
 * Look at adding Modals to the project.
 
-## Wednesday 25/05/22
+## Wednesday - 25/05/22
 Group:
 * Prepped and merged the files for the demo on Wednesday evening
 
