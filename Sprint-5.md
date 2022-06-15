@@ -125,3 +125,26 @@ AOB:
 * Look at adding Modals to the project.
 
 ## Wednesday 25/05/22
+Group:
+* Prepped and merged the files for the demo on Wednesday evening
+
+Nick & Shirel:
+* Fixed the overall view styling for the order details and role sections
+* Implemented an updated display for login/registration page and role definition in the main view
+
+Shirel:
+* Working on the Administration CRUD on the app (Create form)
+
+Noah:
+* Worked with Deji to fix the production check navigation bar routing
+
+AOB:
+* Robert cancelled the demo due to work conflicts, but the team will still show it to Frans
+* We can show the current version to Robert on the site visit next sprint, and plan a new date for the next sprint with Robert
+* Noah will test and merge the production check and initial check branches with the new routing
+* Nick has a laptop once again so can help contribute to coding directly
+* Nick will transcribe the previous Stand-up minutes to a digital document which can be stored and shared online
+
+## Thursday 26/06/22 & Friday 27/06/22
+* Ascension Day & Day After Ascension Day
+* Time Off
