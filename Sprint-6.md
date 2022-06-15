@@ -127,5 +127,5 @@ AOB:
 
 ## Thursday - 09/06/22
 Group:
-Demo Prep in the morning
-Demo with Client and Daan in the afternoon
+* Demo Prep in the morning
+* Demo with Client and Daan in the afternoon
