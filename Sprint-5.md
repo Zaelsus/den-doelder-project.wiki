@@ -1,4 +1,4 @@
-## Monday - 16/5/22:
+## Monday - 16/05/22:
 Morning lecture about DevOps from Loek
 
 Sprint planning and tasks division, github and wiki update. 
@@ -17,7 +17,7 @@ Sprint planning and tasks division, github and wiki update.
 
 Working on minor project tasks and mainly on personal assignments. 
 
-## Tuesday - 17/5/22:
+## Tuesday - 17/05/22:
 Morning lecture about APIs from Rimmert 
 
 Short standup. 
