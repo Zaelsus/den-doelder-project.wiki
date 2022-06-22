@@ -159,7 +159,40 @@ Presentation at Den Doelder
 * Do we want to delay the presentation for a week so we can go to the company and do a presentation there – Team in agreement, waiting on the other team
 
 ## Tuesday - 21/06/22
+Stand-up 21/06/22
 
+Deji
+Updated the logic that you can add more pallets than needs to be produced on the Prod page, can see the quantity to be produced, the total produced and additional pallets on top
+	
+	Feedback to the Initial/Prod checks
+		Some sections aren’t clear when they aren’t selected, and the page reloads
+		The Soort/Balk section should be highlighted as a pick one better
+
+Noah
+	Went on the site visit
+Did the start/stop/pause logic done for the driver, some minor bugs that still needed cleaning (Fixed by shirel)
+Merged some branches to the test branch
+
+Nick
+	Went on site visit
+Worked on making the stop button prompts a modal, some issues with display and variable passing but linking in with Manon to fix these
+
+Shirel
+	Worked with the team in merging branches.
+Worked with Manon to merge notes and resolved conflicts/made tweaks to blades to incorporate the new.
+Changed the Truck Driver logic to help load pages on their views
+Worked on incorporating Excel files into the database
+Changed logic for Order Status, orders can’t be changed back to Admin Hold anymore due to affecting event listeners. The Disabled Order button now paused orders on the Admin side, so event listeners can correctly work and update to In Production where necessary
+
+ 
+Manon
+	Did the Admin Modal	
+	Whenever it’s a lunch break or end of shift it doesn’t need a note.
+	If you fill in a regular note, but it’s an Issue then you can log a fix for it
+
+AOB
+	Driver status goes from In Progress to No Driver when paused, was this intentional?
+	Driver navigation focuses on a specific order
 
 ## Wednesday - 22/06/22
 
