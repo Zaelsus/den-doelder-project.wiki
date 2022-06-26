@@ -161,43 +161,100 @@ Presentation at Den Doelder
 ## Tuesday - 21/06/22
 Stand-up 21/06/22
 
-Deji
-Updated the logic that you can add more pallets than needs to be produced on the Prod page, can see the quantity to be produced, the total produced and additional pallets on top
+Deji:
+* Updated the logic that you can add more pallets than needs to be produced on the Prod page, can see the quantity to be produced, the total produced and additional pallets on top
 	
-	Feedback to the Initial/Prod checks
-		Some sections aren’t clear when they aren’t selected, and the page reloads
-		The Soort/Balk section should be highlighted as a pick one better
+* Feedback to the Initial/Prod checks
+  * Some sections aren’t clear when they aren’t selected, and the page reloads
+  * The Soort/Balk section should be highlighted as a pick one better
 
-Noah
-	Went on the site visit
+Noah:
+* Went on the site visit
 Did the start/stop/pause logic done for the driver, some minor bugs that still needed cleaning (Fixed by shirel)
 Merged some branches to the test branch
 
 Nick
-	Went on site visit
-Worked on making the stop button prompts a modal, some issues with display and variable passing but linking in with Manon to fix these
+* Went on site visit
+* Worked on making the stop button prompts a modal, some issues with display and variable passing but linking in with Manon to fix these
 
 Shirel
-	Worked with the team in merging branches.
-Worked with Manon to merge notes and resolved conflicts/made tweaks to blades to incorporate the new.
-Changed the Truck Driver logic to help load pages on their views
-Worked on incorporating Excel files into the database
-Changed logic for Order Status, orders can’t be changed back to Admin Hold anymore due to affecting event listeners. The Disabled Order button now paused orders on the Admin side, so event listeners can correctly work and update to In Production where necessary
+* Worked with the team in merging branches.
+* Worked with Manon to merge notes and resolved conflicts/made tweaks to blades to incorporate the new.
+* Changed the Truck Driver logic to help load pages on their views
+* Worked on incorporating Excel files into the database
+* Changed logic for Order Status, orders can’t be changed back to Admin Hold anymore due to affecting event listeners. The Disabled Order button now paused orders on the Admin side, so event listeners can correctly work and update to In Production where necessary
 
- 
-Manon
-	Did the Admin Modal	
-	Whenever it’s a lunch break or end of shift it doesn’t need a note.
-	If you fill in a regular note, but it’s an Issue then you can log a fix for it
+Manon:
+* Did the Admin Modal	
+* Whenever it’s a lunch break or end of shift it doesn’t need a note.
+* If you fill in a regular note, but it’s an Issue then you can log a fix for it
 
-AOB
-	Driver status goes from In Progress to No Driver when paused, was this intentional?
-	Driver navigation focuses on a specific order
+AOB:
+* Driver status goes from In Progress to No Driver when paused, was this intentional?
+* Driver navigation focuses on a specific order
 
 ## Wednesday - 22/06/22
+Manon:
+* Was unwell so couldn’t finish work
+* Working on updating the Notes to implement the changes from the on-site feedback 
 
+Deji:
+* Wasn’t able to do anything due to meeting conflicts
+* Looking into creating the ERD
+
+Nick:
+* Worked on the pallet location button integration to the Driver view but needs help with implementing the code logic to the blade. Shirel will be helping with this
+* Update the stop button to use a Modal
+
+Noah:
+* Worked on the report views
+* Of the 4 screens, 3 are working but not finialised.
+* Working on finishing the interaction between timestamps, recording time
+* Managed to get it to calculate average time
+
+Shirel:
+* Finished implementing the CSV files to the project
+* Need to adjust the Create/Edit order forms to work with them
+  * It automatically picks the material quantities on the system
+  * The materials used are automatically 
+* Created a new event listener to account for yesterday’s automatic status update, should be working as intended
+ 
+AOB:
+* Project is due on Sunday so we should look to have the code packaged
+* Business Process needs to be updated to modern view	
 
 ## Thursday - 23/06/22
+Deji:
+* Made changes to the production check forms to match client requirements
 
+Manon:
+* Converted the Log Pallets into a modal, had to put a pop-up message when the user exceeds the production quantity since you can’t redirect to the modal normally.
+* Updated the notes on the back end, with event listeners and JS to autofill the note titles based off the selected label .
+
+Nick:
+* Did work on the Product Location CRUD, has basic crud set up but needs logic to make it not pick existing locations for that pallet
+* Need to develop the feature with business logic for the personal features section
+
+Noah:
+* Created the Hourly Reports pages and merged the updates to the off-main branch
 
 ## Friday - 24/06/22
+Nick:
+* Worked on the Location change features and have business logic running for it.
+  * Needs to fix the URL token issue and also implement the removal/reducing of pallets from a location.
+
+Noah:
+* Finalised Reports page.
+* Worked on the business process updates.
+
+Shirel:
+* Worked on personal assignments.
+
+Manon:
+* Fixed the notes in the morning.
+* Updated logic for pausing the order, different requirements for different reasons.
+* Changed Log Pallets into a Modal.
+
+Deji:
+* Updated the Initial/Production Checks as per the client’s information from the demo
+* Working on updating the ERD for final submission
